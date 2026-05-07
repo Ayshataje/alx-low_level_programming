@@ -1,0 +1,220 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SKNBASE — Premium Skincare, Qatar</title>
+  <meta name="description" content="SKNBASE — Premium skincare essentials curated for Qatar. Clean, effective, luxurious." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:ital,wght@0,400;0,500;0,600;0,700;1,400;1,500&family=Inter:wght@300;400;500;600&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="nav-container">
+      <button class="hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+      <a href="/" class="logo">SKNBASE</a>
+      <ul class="nav-links" id="navLinks">
+        <li><a href="#shop">Shop</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#ingredients">Ingredients</a></li>
+        <li><a href="#reviews">Reviews</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+      <div class="nav-actions">
+        <button class="lang-toggle" id="langToggle" aria-label="Switch language">عربي</button>
+        <a href="#cart" class="cart-link" aria-label="Cart">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5" stroke-linecap="round" stroke-linejoin="round"><circle cx="9" cy="21" r="1"/><circle cx="20" cy="21" r="1"/><path d="M1 1h4l2.68 13.39a2 2 0 0 0 2 1.61h9.72a2 2 0 0 0 2-1.61L23 6H6"/></svg>
+          <span class="cart-count" id="cartCount">0</span>
+        </a>
+      </div>
+    </div>
+  </nav>
+
+  <!-- HERO -->
+  <section class="hero" id="hero">
+    <div class="hero-overlay"></div>
+    <div class="hero-content">
+      <p class="hero-sup-title" data-i18n="hero.subtitle">Clean beauty, curated for you.</p>
+      <h1 class="hero-title" data-i18n="hero.title">Your Skin.<br />Our Science.</h1>
+      <p class="hero-desc" data-i18n="hero.desc">Premium skincare essentials — now shipping across Qatar.</p>
+      <a href="#shop" class="btn btn-primary" data-i18n="hero.cta">Explore the Collection</a>
+    </div>
+    <div class="hero-scroll">
+      <span data-i18n="hero.scroll">Scroll</span>
+      <div class="scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- SHOP / PRODUCTS -->
+  <section class="section products" id="shop">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag" data-i18n="shop.tag">The Collection</span>
+        <h2 class="section-title" data-i18n="shop.title">Essentials for every ritual</h2>
+        <p class="section-desc" data-i18n="shop.desc">Minimal ingredients. Maximum results. Dermatologist-approved.</p>
+      </div>
+      <div class="product-grid" id="productGrid">
+        <!-- Products injected by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- ABOUT -->
+  <section class="section about" id="about">
+    <div class="container about-grid">
+      <div class="about-image">
+        <div class="about-image-placeholder">
+          <span>✦</span>
+        </div>
+      </div>
+      <div class="about-text">
+        <span class="section-tag" data-i18n="about.tag">Our Story</span>
+        <h2 class="section-title" data-i18n="about.title">Born for Qatar's climate</h2>
+        <p data-i18n="about.p1">SKNBASE was created with one belief: your skin deserves better. Formulated for the unique climate of Qatar, our products combine cutting-edge science with the purest ingredients nature has to offer.</p>
+        <p data-i18n="about.p2">Every product is cruelty-free, paraben-free, and packaged sustainably. Because beauty should never come at a cost — to you or the planet.</p>
+        <a href="#ingredients" class="btn btn-secondary" data-i18n="about.cta">See our ingredients</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- INGREDIENTS -->
+  <section class="section ingredients" id="ingredients">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag" data-i18n="ingredients.tag">Clean Science</span>
+        <h2 class="section-title" data-i18n="ingredients.title">What we put in</h2>
+        <p class="section-desc" data-i18n="ingredients.desc">Only what your skin needs. Nothing it doesn't.</p>
+      </div>
+      <div class="ingredients-grid">
+        <div class="ingredient-card">
+          <div class="ingredient-icon">🌿</div>
+          <h3>Niacinamide</h3>
+          <p data-i18n="ingredients.niacinamide">Brightens, evens texture, and minimizes pores.</p>
+        </div>
+        <div class="ingredient-card">
+          <div class="ingredient-icon">💧</div>
+          <h3>Hyaluronic Acid</h3>
+          <p data-i18n="ingredients.ha">Deep hydration that locks in moisture for 24h.</p>
+        </div>
+        <div class="ingredient-card">
+          <div class="ingredient-icon">🌹</div>
+          <h3>Rosehip Oil</h3>
+          <p data-i18n="ingredients.rosehip">Rich in antioxidants, vitamins, and essential fatty acids.</p>
+        </div>
+        <div class="ingredient-card">
+          <div class="ingredient-icon">🍊</div>
+          <h3>Vitamin C</h3>
+          <p data-i18n="ingredients.vitc">Powerful brightening and collagen-boosting antioxidant.</p>
+        </div>
+        <div class="ingredient-card">
+          <div class="ingredient-icon">🧴</div>
+          <h3>Squalane</h3>
+          <p data-i18n="ingredients.squalane">Weightless hydration that mimics skin's natural oils.</p>
+        </div>
+        <div class="ingredient-card">
+          <div class="ingredient-icon">🌱</div>
+          <h3>Centella Asiatica</h3>
+          <p data-i18n="ingredients.centella">Soothes inflammation and accelerates skin repair.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- REVIEWS -->
+  <section class="section reviews" id="reviews">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-tag" data-i18n="reviews.tag">Real Results</span>
+        <h2 class="section-title" data-i18n="reviews.title">Loved by thousands</h2>
+      </div>
+      <div class="reviews-grid" id="reviewsGrid">
+        <!-- Injected by JS -->
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT / NEWSLETTER -->
+  <section class="section contact" id="contact">
+    <div class="container contact-content">
+      <div class="section-header">
+        <span class="section-tag" data-i18n="contact.tag">Stay Connected</span>
+        <h2 class="section-title" data-i18n="contact.title">Be the first to know</h2>
+        <p class="section-desc" data-i18n="contact.desc">New drops, exclusive offers, and skincare tips — delivered to your inbox.</p>
+      </div>
+      <form class="newsletter-form" id="newsletterForm">
+        <input type="email" placeholder="Enter your email" required id="newsletterEmail" />
+        <button type="submit" class="btn btn-primary" data-i18n="contact.cta">Subscribe</button>
+      </form>
+      <p class="contact-note" data-i18n="contact.note">We'll never spam you. Unsubscribe anytime.</p>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container footer-grid">
+      <div class="footer-brand">
+        <a href="/" class="logo">SKNBASE</a>
+        <p data-i18n="footer.tagline">Premium skincare, crafted for Qatar.</p>
+        <div class="social-links">
+          <a href="#" aria-label="Instagram">IG</a>
+          <a href="#" aria-label="TikTok">TT</a>
+          <a href="#" aria-label="Snapchat">SC</a>
+          <a href="#" aria-label="WhatsApp">WA</a>
+        </div>
+      </div>
+      <div class="footer-links">
+        <h4 data-i18n="footer.shop">Shop</h4>
+        <a href="#" data-i18n="footer.all">All Products</a>
+        <a href="#" data-i18n="footer.new">New Arrivals</a>
+        <a href="#" data-i18n="footer.best">Best Sellers</a>
+        <a href="#" data-i18n="footer.sets">Gift Sets</a>
+      </div>
+      <div class="footer-links">
+        <h4 data-i18n="footer.help">Help</h4>
+        <a href="#" data-i18n="footer.shipping">Shipping & Delivery</a>
+        <a href="#" data-i18n="footer.returns">Returns & Exchanges</a>
+        <a href="#" data-i18n="footer.faq">FAQ</a>
+        <a href="#" data-i18n="footer.contact_us">Contact Us</a>
+      </div>
+      <div class="footer-links">
+        <h4 data-i18n="footer.legal">Legal</h4>
+        <a href="#" data-i18n="footer.privacy">Privacy Policy</a>
+        <a href="#" data-i18n="footer.terms">Terms of Service</a>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 SKNBASE. <span data-i18n="footer.rights">All rights reserved.</span></p>
+        <p data-i18n="footer.delivers">Delivering across Qatar — Doha, Al Wakrah, Al Khor & more.</p>
+      </div>
+    </div>
+  </footer>
+
+  <!-- CART SIDEBAR -->
+  <div class="cart-sidebar" id="cartSidebar">
+    <div class="cart-header">
+      <h3 data-i18n="cart.title">Your Cart</h3>
+      <button id="cartClose" aria-label="Close cart">&times;</button>
+    </div>
+    <div class="cart-items" id="cartItems">
+      <p class="cart-empty" data-i18n="cart.empty">Your cart is empty.</p>
+    </div>
+    <div class="cart-footer">
+      <div class="cart-total">
+        <span data-i18n="cart.total">Total</span>
+        <span id="cartTotal">QAR 0</span>
+      </div>
+      <button class="btn btn-primary btn-full" data-i18n="cart.checkout">Checkout</button>
+    </div>
+  </div>
+  <div class="cart-overlay" id="cartOverlay"></div>
+
+  <script src="js/data.js"></script>
+  <script src="js/i18n.js"></script>
+  <script src="js/main.js"></script>
+</body>
+</html>
