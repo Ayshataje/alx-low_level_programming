@@ -1,0 +1,638 @@
+<!DOCTYPE html>
+<html lang="en" dir="ltr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SKNBASE — Premium Skincare | Qatar</title>
+  <meta name="description" content="SKNBASE — Luxury skincare crafted for the modern Qatari. Minimalist formulas, maximum results." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,500;0,600;1,300;1,400&family=Inter:wght@300;400;500;600&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- ─── ANNOUNCEMENT BAR ─── -->
+  <div class="announcement-bar">
+    <p>Free shipping on orders over 200 QAR &nbsp;·&nbsp; Complimentary samples with every order &nbsp;·&nbsp; <span class="ar">شحن مجاني للطلبات فوق ٢٠٠ ريال</span></p>
+  </div>
+
+  <!-- ─── NAVIGATION ─── -->
+  <header class="header" id="header">
+    <nav class="nav container">
+      <button class="nav__hamburger" id="hamburger" aria-label="Menu">
+        <span></span><span></span><span></span>
+      </button>
+
+      <a href="#" class="nav__logo">SKNBASE</a>
+
+      <ul class="nav__links" id="navLinks">
+        <li><a href="#products">Shop</a></li>
+        <li><a href="#ritual">Ritual</a></li>
+        <li><a href="#ingredients">Ingredients</a></li>
+        <li><a href="#about">About</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+
+      <div class="nav__actions">
+        <button class="nav__icon" aria-label="Search">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><circle cx="11" cy="11" r="8"/><path d="m21 21-4.35-4.35"/></svg>
+        </button>
+        <button class="nav__icon" aria-label="Cart" id="cartBtn">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4z"/><line x1="3" y1="6" x2="21" y2="6"/><path d="M16 10a4 4 0 0 1-8 0"/></svg>
+          <span class="cart-count" id="cartCount">0</span>
+        </button>
+      </div>
+    </nav>
+  </header>
+
+  <!-- ─── MOBILE MENU ─── -->
+  <div class="mobile-menu" id="mobileMenu">
+    <button class="mobile-menu__close" id="menuClose">✕</button>
+    <ul>
+      <li><a href="#products" class="menu-link">Shop</a></li>
+      <li><a href="#ritual" class="menu-link">Ritual</a></li>
+      <li><a href="#ingredients" class="menu-link">Ingredients</a></li>
+      <li><a href="#about" class="menu-link">About</a></li>
+      <li><a href="#contact" class="menu-link">Contact</a></li>
+    </ul>
+    <p class="mobile-menu__tagline">Skin that speaks for itself.</p>
+  </div>
+  <div class="overlay" id="overlay"></div>
+
+  <!-- ─── HERO ─── -->
+  <section class="hero" id="hero">
+    <div class="hero__bg">
+      <div class="hero__gradient"></div>
+    </div>
+    <div class="hero__content container">
+      <span class="hero__eyebrow">New Collection — Summer 2025</span>
+      <h1 class="hero__title">Your skin,<br /><em>perfected.</em></h1>
+      <p class="hero__subtitle">Minimalist luxury skincare formulated for the Gulf climate. Clean ingredients, visible results.</p>
+      <div class="hero__cta">
+        <a href="#products" class="btn btn--primary">Shop the Collection</a>
+        <a href="#ritual" class="btn btn--ghost">Discover the Ritual</a>
+      </div>
+    </div>
+    <div class="hero__scroll">
+      <span>Scroll</span>
+      <div class="hero__scroll-line"></div>
+    </div>
+  </section>
+
+  <!-- ─── MARQUEE ─── -->
+  <div class="marquee">
+    <div class="marquee__track">
+      <span>Clean Beauty</span><span>·</span>
+      <span>Dermatologist Tested</span><span>·</span>
+      <span>Gulf Climate Formula</span><span>·</span>
+      <span>Cruelty Free</span><span>·</span>
+      <span>Made in Qatar</span><span>·</span>
+      <span>Clean Beauty</span><span>·</span>
+      <span>Dermatologist Tested</span><span>·</span>
+      <span>Gulf Climate Formula</span><span>·</span>
+      <span>Cruelty Free</span><span>·</span>
+      <span>Made in Qatar</span><span>·</span>
+      <span>Clean Beauty</span><span>·</span>
+      <span>Dermatologist Tested</span><span>·</span>
+      <span>Gulf Climate Formula</span><span>·</span>
+      <span>Cruelty Free</span><span>·</span>
+      <span>Made in Qatar</span><span>·</span>
+    </div>
+  </div>
+
+  <!-- ─── FEATURED PRODUCTS ─── -->
+  <section class="products" id="products">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Bestsellers</span>
+        <h2 class="section-title">The Edit</h2>
+        <p class="section-subtitle">Curated essentials for your daily ritual</p>
+      </div>
+
+      <div class="products__filter">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="cleanse">Cleanse</button>
+        <button class="filter-btn" data-filter="treat">Treat</button>
+        <button class="filter-btn" data-filter="moisturise">Moisturise</button>
+        <button class="filter-btn" data-filter="protect">Protect</button>
+      </div>
+
+      <div class="products__grid" id="productsGrid">
+
+        <!-- Product 1 -->
+        <div class="product-card" data-category="moisturise">
+          <div class="product-card__image-wrap">
+            <div class="product-card__image product-card__image--1"></div>
+            <div class="product-card__badge">Bestseller</div>
+            <button class="product-card__quick-add" data-id="1" data-name="Barrier Peptide Cream" data-price="185">Quick Add</button>
+          </div>
+          <div class="product-card__info">
+            <span class="product-card__category">Moisturise</span>
+            <h3 class="product-card__name">Barrier Peptide Cream</h3>
+            <p class="product-card__desc">Rebuilds and strengthens the skin barrier with ceramides and niacinamide.</p>
+            <div class="product-card__footer">
+              <span class="product-card__price">185 QAR</span>
+              <button class="btn btn--small" data-id="1" data-name="Barrier Peptide Cream" data-price="185">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 2 -->
+        <div class="product-card" data-category="treat">
+          <div class="product-card__image-wrap">
+            <div class="product-card__image product-card__image--2"></div>
+            <div class="product-card__badge product-card__badge--new">New</div>
+            <button class="product-card__quick-add" data-id="2" data-name="Glazing Serum" data-price="220">Quick Add</button>
+          </div>
+          <div class="product-card__info">
+            <span class="product-card__category">Treat</span>
+            <h3 class="product-card__name">Glazing Serum</h3>
+            <p class="product-card__desc">Hyaluronic acid complex for a dewy, glass-skin finish that lasts all day.</p>
+            <div class="product-card__footer">
+              <span class="product-card__price">220 QAR</span>
+              <button class="btn btn--small" data-id="2" data-name="Glazing Serum" data-price="220">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 3 -->
+        <div class="product-card" data-category="cleanse">
+          <div class="product-card__image-wrap">
+            <div class="product-card__image product-card__image--3"></div>
+            <button class="product-card__quick-add" data-id="3" data-name="Milky Gel Cleanser" data-price="145">Quick Add</button>
+          </div>
+          <div class="product-card__info">
+            <span class="product-card__category">Cleanse</span>
+            <h3 class="product-card__name">Milky Gel Cleanser</h3>
+            <p class="product-card__desc">Gentle pH-balanced formula that removes impurities without stripping moisture.</p>
+            <div class="product-card__footer">
+              <span class="product-card__price">145 QAR</span>
+              <button class="btn btn--small" data-id="3" data-name="Milky Gel Cleanser" data-price="145">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 4 -->
+        <div class="product-card" data-category="protect">
+          <div class="product-card__image-wrap">
+            <div class="product-card__image product-card__image--4"></div>
+            <div class="product-card__badge">SPF 50+</div>
+            <button class="product-card__quick-add" data-id="4" data-name="Invisible Shield SPF 50+" data-price="195">Quick Add</button>
+          </div>
+          <div class="product-card__info">
+            <span class="product-card__category">Protect</span>
+            <h3 class="product-card__name">Invisible Shield SPF 50+</h3>
+            <p class="product-card__desc">Weightless broad-spectrum protection formulated for Qatar's intense sun.</p>
+            <div class="product-card__footer">
+              <span class="product-card__price">195 QAR</span>
+              <button class="btn btn--small" data-id="4" data-name="Invisible Shield SPF 50+" data-price="195">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 5 -->
+        <div class="product-card" data-category="treat">
+          <div class="product-card__image-wrap">
+            <div class="product-card__image product-card__image--5"></div>
+            <button class="product-card__quick-add" data-id="5" data-name="Retinol Night Elixir" data-price="265">Quick Add</button>
+          </div>
+          <div class="product-card__info">
+            <span class="product-card__category">Treat</span>
+            <h3 class="product-card__name">Retinol Night Elixir</h3>
+            <p class="product-card__desc">Encapsulated retinol with bakuchiol for visible renewal while you sleep.</p>
+            <div class="product-card__footer">
+              <span class="product-card__price">265 QAR</span>
+              <button class="btn btn--small" data-id="5" data-name="Retinol Night Elixir" data-price="265">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Product 6 -->
+        <div class="product-card" data-category="moisturise">
+          <div class="product-card__image-wrap">
+            <div class="product-card__image product-card__image--6"></div>
+            <div class="product-card__badge product-card__badge--new">New</div>
+            <button class="product-card__quick-add" data-id="6" data-name="Dew Drops Eye Cream" data-price="175">Quick Add</button>
+          </div>
+          <div class="product-card__info">
+            <span class="product-card__category">Moisturise</span>
+            <h3 class="product-card__name">Dew Drops Eye Cream</h3>
+            <p class="product-card__desc">Caffeine and peptide complex to brighten, depuff and firm the eye area.</p>
+            <div class="product-card__footer">
+              <span class="product-card__price">175 QAR</span>
+              <button class="btn btn--small" data-id="6" data-name="Dew Drops Eye Cream" data-price="175">Add to Cart</button>
+            </div>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="products__cta">
+        <a href="#" class="btn btn--outline">View All Products</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── RITUAL SECTION ─── -->
+  <section class="ritual" id="ritual">
+    <div class="container">
+      <div class="ritual__layout">
+        <div class="ritual__visual">
+          <div class="ritual__image-stack">
+            <div class="ritual__img ritual__img--back"></div>
+            <div class="ritual__img ritual__img--front"></div>
+          </div>
+        </div>
+        <div class="ritual__content">
+          <span class="section-eyebrow">The SKNBASE Method</span>
+          <h2 class="section-title">A ritual,<br /><em>not a routine.</em></h2>
+          <p>We believe skincare should feel like a moment of luxury, not a chore. The SKNBASE method is built on four pillars — cleanse, treat, moisturise, protect — each step intentional, each formula purposeful.</p>
+          <p>Designed for the Gulf climate, our products work in harmony with your skin's natural rhythm, adapting to humidity, heat, and the demands of modern life in Qatar.</p>
+          <div class="ritual__steps">
+            <div class="ritual__step">
+              <span class="ritual__step-num">01</span>
+              <div>
+                <h4>Cleanse</h4>
+                <p>Remove without stripping. Prepare without disrupting.</p>
+              </div>
+            </div>
+            <div class="ritual__step">
+              <span class="ritual__step-num">02</span>
+              <div>
+                <h4>Treat</h4>
+                <p>Target. Correct. Transform with active ingredients.</p>
+              </div>
+            </div>
+            <div class="ritual__step">
+              <span class="ritual__step-num">03</span>
+              <div>
+                <h4>Moisturise</h4>
+                <p>Seal in hydration. Strengthen the barrier. Glow.</p>
+              </div>
+            </div>
+            <div class="ritual__step">
+              <span class="ritual__step-num">04</span>
+              <div>
+                <h4>Protect</h4>
+                <p>Shield from UV, pollution, and environmental stress.</p>
+              </div>
+            </div>
+          </div>
+          <a href="#products" class="btn btn--primary">Build Your Ritual</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── INGREDIENTS ─── -->
+  <section class="ingredients" id="ingredients">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">What's Inside</span>
+        <h2 class="section-title">Ingredients we<br /><em>stand behind.</em></h2>
+        <p class="section-subtitle">Every ingredient is chosen with intention. No fillers, no compromise.</p>
+      </div>
+      <div class="ingredients__grid">
+        <div class="ingredient-card">
+          <div class="ingredient-card__icon">✦</div>
+          <h3>Hyaluronic Acid</h3>
+          <p>Multi-weight molecules that hydrate at every layer of the skin, holding up to 1000x their weight in water.</p>
+        </div>
+        <div class="ingredient-card">
+          <div class="ingredient-card__icon">◈</div>
+          <h3>Niacinamide</h3>
+          <p>Brightens, minimises pores, and regulates sebum — the ultimate multi-tasker for Gulf skin.</p>
+        </div>
+        <div class="ingredient-card">
+          <div class="ingredient-card__icon">❋</div>
+          <h3>Ceramides</h3>
+          <p>Restore and reinforce the skin barrier, locking in moisture and keeping irritants out.</p>
+        </div>
+        <div class="ingredient-card">
+          <div class="ingredient-card__icon">◇</div>
+          <h3>Peptides</h3>
+          <p>Signal proteins that stimulate collagen production for firmer, more youthful-looking skin.</p>
+        </div>
+        <div class="ingredient-card">
+          <div class="ingredient-card__icon">✿</div>
+          <h3>Bakuchiol</h3>
+          <p>Plant-based retinol alternative — all the renewal benefits, none of the irritation.</p>
+        </div>
+        <div class="ingredient-card">
+          <div class="ingredient-card__icon">◉</div>
+          <h3>Vitamin C</h3>
+          <p>Stabilised ascorbic acid that brightens, evens tone, and protects against oxidative stress.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── BUNDLE / SETS ─── -->
+  <section class="bundles">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Curated Sets</span>
+        <h2 class="section-title">The perfect gift.</h2>
+      </div>
+      <div class="bundles__grid">
+        <div class="bundle-card bundle-card--large">
+          <div class="bundle-card__image bundle-card__image--1"></div>
+          <div class="bundle-card__content">
+            <span class="bundle-card__tag">Save 15%</span>
+            <h3>The Starter Ritual</h3>
+            <p>Cleanser + Serum + Moisturiser — everything you need to begin.</p>
+            <div class="bundle-card__pricing">
+              <span class="bundle-card__original">530 QAR</span>
+              <span class="bundle-card__price">450 QAR</span>
+            </div>
+            <button class="btn btn--primary" data-id="bundle1" data-name="The Starter Ritual" data-price="450">Add to Cart</button>
+          </div>
+        </div>
+        <div class="bundle-card">
+          <div class="bundle-card__image bundle-card__image--2"></div>
+          <div class="bundle-card__content">
+            <span class="bundle-card__tag">Save 20%</span>
+            <h3>The Full Ritual</h3>
+            <p>Complete 6-step system for transformative results.</p>
+            <div class="bundle-card__pricing">
+              <span class="bundle-card__original">1,185 QAR</span>
+              <span class="bundle-card__price">950 QAR</span>
+            </div>
+            <button class="btn btn--primary" data-id="bundle2" data-name="The Full Ritual" data-price="950">Add to Cart</button>
+          </div>
+        </div>
+        <div class="bundle-card">
+          <div class="bundle-card__image bundle-card__image--3"></div>
+          <div class="bundle-card__content">
+            <span class="bundle-card__tag">Gift Set</span>
+            <h3>The Gift of Glow</h3>
+            <p>Beautifully boxed — the perfect luxury gift for any occasion.</p>
+            <div class="bundle-card__pricing">
+              <span class="bundle-card__price">380 QAR</span>
+            </div>
+            <button class="btn btn--primary" data-id="bundle3" data-name="The Gift of Glow" data-price="380">Add to Cart</button>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── TESTIMONIALS ─── -->
+  <section class="testimonials">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-eyebrow">Real Results</span>
+        <h2 class="section-title">What they're saying.</h2>
+      </div>
+      <div class="testimonials__grid">
+        <div class="testimonial-card">
+          <div class="testimonial-card__stars">★★★★★</div>
+          <p class="testimonial-card__text">"My skin has never looked better. The Glazing Serum is everything — I get compliments every single day. Worth every riyal."</p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar testimonial-card__avatar--1"></div>
+            <div>
+              <strong>Fatima Al-Thani</strong>
+              <span>Doha, Qatar</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card testimonial-card--featured">
+          <div class="testimonial-card__stars">★★★★★</div>
+          <p class="testimonial-card__text">"Finally a brand that understands our climate. The SPF doesn't feel heavy or leave a white cast — it's genuinely invisible. I've tried everything and nothing compares."</p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar testimonial-card__avatar--2"></div>
+            <div>
+              <strong>Mariam Hassan</strong>
+              <span>The Pearl, Qatar</span>
+            </div>
+          </div>
+        </div>
+        <div class="testimonial-card">
+          <div class="testimonial-card__stars">★★★★★</div>
+          <p class="testimonial-card__text">"The Barrier Peptide Cream saved my skin after years of over-exfoliating. Gentle, effective, and the packaging is absolutely beautiful."</p>
+          <div class="testimonial-card__author">
+            <div class="testimonial-card__avatar testimonial-card__avatar--3"></div>
+            <div>
+              <strong>Noura Al-Kuwari</strong>
+              <span>Lusail, Qatar</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── ABOUT ─── -->
+  <section class="about" id="about">
+    <div class="container">
+      <div class="about__layout">
+        <div class="about__content">
+          <span class="section-eyebrow">Our Story</span>
+          <h2 class="section-title">Born in Qatar.<br /><em>Built for you.</em></h2>
+          <p>SKNBASE was founded in Doha with a single belief: that luxury skincare should be accessible, effective, and honest. We grew up in the Gulf — we understand the heat, the humidity, the air conditioning, and the unique needs of skin in this region.</p>
+          <p>Every formula is developed with dermatologists, tested in Qatar's climate, and crafted from the cleanest ingredients available. No greenwashing. No empty promises. Just skin that works.</p>
+          <div class="about__stats">
+            <div class="about__stat">
+              <span class="about__stat-num">12</span>
+              <span class="about__stat-label">Clean Formulas</span>
+            </div>
+            <div class="about__stat">
+              <span class="about__stat-num">98%</span>
+              <span class="about__stat-label">Customer Satisfaction</span>
+            </div>
+            <div class="about__stat">
+              <span class="about__stat-num">0</span>
+              <span class="about__stat-label">Harmful Ingredients</span>
+            </div>
+          </div>
+        </div>
+        <div class="about__visual">
+          <div class="about__image"></div>
+          <div class="about__badge">
+            <span>Certified</span>
+            <strong>Clean Beauty</strong>
+            <span>Qatar 2025</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── NEWSLETTER ─── -->
+  <section class="newsletter">
+    <div class="container">
+      <div class="newsletter__inner">
+        <span class="section-eyebrow">Join the Community</span>
+        <h2>Get 10% off your first order.</h2>
+        <p>Subscribe for exclusive offers, skincare tips, and early access to new launches.</p>
+        <form class="newsletter__form" id="newsletterForm">
+          <input type="email" placeholder="Your email address" required />
+          <button type="submit" class="btn btn--primary">Subscribe</button>
+        </form>
+        <p class="newsletter__disclaimer">By subscribing you agree to our Privacy Policy. Unsubscribe anytime.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── CONTACT ─── -->
+  <section class="contact" id="contact">
+    <div class="container">
+      <div class="contact__layout">
+        <div class="contact__info">
+          <span class="section-eyebrow">Get in Touch</span>
+          <h2 class="section-title">We're here<br /><em>for you.</em></h2>
+          <p>Our skincare experts are available to help you build the perfect routine for your skin type and concerns.</p>
+          <div class="contact__details">
+            <div class="contact__detail">
+              <strong>Email</strong>
+              <a href="mailto:hello@sknbase.qa">hello@sknbase.qa</a>
+            </div>
+            <div class="contact__detail">
+              <strong>WhatsApp</strong>
+              <a href="https://wa.me/97412345678">+974 1234 5678</a>
+            </div>
+            <div class="contact__detail">
+              <strong>Location</strong>
+              <span>Villaggio Mall, Doha, Qatar</span>
+            </div>
+            <div class="contact__detail">
+              <strong>Hours</strong>
+              <span>Sat–Thu: 10am – 10pm</span>
+            </div>
+          </div>
+        </div>
+        <form class="contact__form" id="contactForm">
+          <div class="form-group">
+            <label>Full Name</label>
+            <input type="text" placeholder="Your name" required />
+          </div>
+          <div class="form-group">
+            <label>Email</label>
+            <input type="email" placeholder="your@email.com" required />
+          </div>
+          <div class="form-group">
+            <label>Skin Concern</label>
+            <select>
+              <option value="">Select your concern</option>
+              <option>Hydration & Dryness</option>
+              <option>Oiliness & Pores</option>
+              <option>Hyperpigmentation</option>
+              <option>Anti-Ageing</option>
+              <option>Sensitivity</option>
+              <option>Acne & Breakouts</option>
+            </select>
+          </div>
+          <div class="form-group">
+            <label>Message</label>
+            <textarea placeholder="Tell us about your skin..." rows="4"></textarea>
+          </div>
+          <button type="submit" class="btn btn--primary">Send Message</button>
+        </form>
+      </div>
+    </div>
+  </section>
+
+  <!-- ─── FOOTER ─── -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__top">
+        <div class="footer__brand">
+          <a href="#" class="footer__logo">SKNBASE</a>
+          <p>Premium skincare for the modern Qatari. Clean formulas, visible results.</p>
+          <div class="footer__social">
+            <a href="#" aria-label="Instagram">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+            </a>
+            <a href="#" aria-label="TikTok">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M9 12a4 4 0 1 0 4 4V4a5 5 0 0 0 5 5"/></svg>
+            </a>
+            <a href="#" aria-label="Snapchat">
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M12 2C8.5 2 6 4.5 6 8v1.5c-.5.2-1 .5-1.5 1-.5.5-.5 1 0 1.5.5.3 1 .5 1.5.5-.5 1-1.5 2-3 2.5.5.5 2 1 4 1 .5 1 1.5 1.5 3 1.5s2.5-.5 3-1.5c2 0 3.5-.5 4-1-1.5-.5-2.5-1.5-3-2.5.5 0 1-.2 1.5-.5.5-.5.5-1 0-1.5-.5-.5-1-.8-1.5-1V8c0-3.5-2.5-6-6-6z"/></svg>
+            </a>
+          </div>
+        </div>
+        <div class="footer__links">
+          <div class="footer__col">
+            <h4>Shop</h4>
+            <ul>
+              <li><a href="#">All Products</a></li>
+              <li><a href="#">Cleanse</a></li>
+              <li><a href="#">Treat</a></li>
+              <li><a href="#">Moisturise</a></li>
+              <li><a href="#">Protect</a></li>
+              <li><a href="#">Gift Sets</a></li>
+            </ul>
+          </div>
+          <div class="footer__col">
+            <h4>Learn</h4>
+            <ul>
+              <li><a href="#">Skin Quiz</a></li>
+              <li><a href="#">Ingredients</a></li>
+              <li><a href="#">The Ritual</a></li>
+              <li><a href="#">Blog</a></li>
+              <li><a href="#">FAQ</a></li>
+            </ul>
+          </div>
+          <div class="footer__col">
+            <h4>Company</h4>
+            <ul>
+              <li><a href="#">About Us</a></li>
+              <li><a href="#">Sustainability</a></li>
+              <li><a href="#">Careers</a></li>
+              <li><a href="#">Press</a></li>
+              <li><a href="#">Contact</a></li>
+            </ul>
+          </div>
+          <div class="footer__col">
+            <h4>Support</h4>
+            <ul>
+              <li><a href="#">Shipping & Returns</a></li>
+              <li><a href="#">Track Order</a></li>
+              <li><a href="#">Privacy Policy</a></li>
+              <li><a href="#">Terms of Service</a></li>
+            </ul>
+          </div>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>© 2025 SKNBASE. All rights reserved. Made with love in Doha, Qatar 🇶🇦</p>
+        <div class="footer__payment">
+          <span>VISA</span>
+          <span>Mastercard</span>
+          <span>Apple Pay</span>
+          <span>KNET</span>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- ─── CART DRAWER ─── -->
+  <div class="cart-drawer" id="cartDrawer">
+    <div class="cart-drawer__header">
+      <h3>Your Cart</h3>
+      <button class="cart-drawer__close" id="cartClose">✕</button>
+    </div>
+    <div class="cart-drawer__items" id="cartItems">
+      <div class="cart-drawer__empty">
+        <p>Your cart is empty.</p>
+        <a href="#products" class="btn btn--outline" id="shopNowBtn">Shop Now</a>
+      </div>
+    </div>
+    <div class="cart-drawer__footer" id="cartFooter" style="display:none">
+      <div class="cart-drawer__subtotal">
+        <span>Subtotal</span>
+        <span id="cartSubtotal">0 QAR</span>
+      </div>
+      <p class="cart-drawer__shipping">Free shipping on orders over 200 QAR</p>
+      <button class="btn btn--primary btn--full">Checkout</button>
+    </div>
+  </div>
+  <div class="cart-overlay" id="cartOverlay"></div>
+
+  <!-- ─── TOAST ─── -->
+  <div class="toast" id="toast"></div>
+
+  <script src="js/main.js"></script>
+</body>
+</html>
